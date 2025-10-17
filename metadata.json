@@ -1,0 +1,5 @@
+{
+  "name": "MbahPri",
+  "description": "An interactive chat application that uses the Gemini API to provide consultations and insights based on the traditional Javanese Primbon.",
+  "requestFramePermissions": []
+}
